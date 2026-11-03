@@ -1,0 +1,25 @@
+# main.py
+from middleware import run_governed_pipeline
+
+if __name__ == "__main__":
+    print("=" * 55)
+    print(" Governed Socratic Agent Initialized (Gemini 3.5 Flash-Lite)")
+    print("=" * 55)
+    print("Type your prompt or type 'exit' to quit.\n")
+
+    turn = 1
+    while True:
+        try:
+            prompt = input("User > ")
+            if not prompt.strip():
+                continue
+            if prompt.strip().lower() in ("exit", "quit"):
+                break
+            
+            response = run_governed_pipeline(prompt, turn=turn)
+            print(f"\nAgent > {response}\n")
+            print("-" * 55)
+            turn += 1
+        except KeyboardInterrupt:
+            print("\nExiting...")
+            break
