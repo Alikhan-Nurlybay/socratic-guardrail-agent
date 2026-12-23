@@ -3,6 +3,9 @@
 Deterministic Python runtime middleware (`middleware.py` + `constitution.py`) that enforces anti-sycophancy, Socratic scaffolding, and client-side PII/boundary checks outside an LLM's weights.
 
 - **Build Write-Up (Medium):** [Beyond Prompt Engineering: Enforcing Anti-Sycophancy via Deterministic Runtime Guardrails](https://medium.com/@alikhan.nurlybay7/beyond-prompt-engineering-enforcing-anti-sycophancy-via-deterministic-runtime-guardrails-63a5bf21d066)
+- **Iterate Write-Up (Medium):** [My Python Program Scored 100% on My Own Test — and Still Failed
+](https://medium.com/@alikhan.nurlybay7/beyond-prompt-engineering-enforcing-anti-sycophancy-via-deterministic-runtime-guardrails-63a5bf21d066)
+
 
 ---
 
